@@ -1,0 +1,59 @@
+ID_Ligne,Nom,Etat,Terminus_Depart,Terminus_Arrivee
+1,A,Fonctionnel,Saint-Germain-en-Laye,Boissy-Saint-Léger
+2,A,Fonctionnel,Boissy-Saint-Léger,Saint-Germain-en-Laye
+3,A,Fonctionnel,Saint-Germain-en-Laye,Marne-la-Vallée Chessy
+4,A,Fonctionnel,Marne-la-Vallée Chessy,Saint-Germain-en-Laye
+5,A,Fonctionnel,Poissy,Boissy-Saint-Léger
+6,A,Fonctionnel,Boissy-Saint-Léger,Poissy
+7,A,Fonctionnel,Poissy,Marne-la-Vallée Chessy
+8,A,Fonctionnel,Marne-la-Vallée Chessy,Poissy
+9,A,Fonctionnel,Cergy Le Haut,Boissy-Saint-Léger
+10,A,Fonctionnel,Boissy-Saint-Léger,Cergy Le Haut
+11,A,Fonctionnel,Cergy Le Haut,Marne-la-Vallée Chessy
+12,A,Fonctionnel,Marne-la-Vallée Chessy,Cergy Le Haut
+13,B,Fonctionnel,Aéroport Charles de Gaulle 2 (Terminal 2),Saint-Rémy-lès-Chevreuse
+14,B,Fonctionnel,Saint-Rémy-lès-Chevreuse,Aéroport Charles de Gaulle 2 (Terminal 2)
+15,B,Fonctionnel,Aéroport Charles de Gaulle 2 (Terminal 2),Robinson
+16,B,Fonctionnel,Robinson,Aéroport Charles de Gaulle 2 (Terminal 2)
+17,B,Fonctionnel,Mitry - Claye,Saint-Rémy-lès-Chevreuse
+18,B,Fonctionnel,Saint-Rémy-lès-Chevreuse,Mitry - Claye
+19,B,Fonctionnel,Mitry - Claye,Robinson
+20,B,Fonctionnel,Robinson,Mitry - Claye
+21,C,Fonctionnel,Pontoise,Massy - Palaiseau
+22,C,Fonctionnel,Massy - Palaiseau,Pontoise
+23,C,Fonctionnel,Pontoise,Saint-Martin d'Étampes
+24,C,Fonctionnel,Saint-Martin d'Étampes,Pontoise
+25,C,Fonctionnel,Pontoise,Dourdan la Forêt
+26,C,Fonctionnel,Dourdan la Forêt,Pontoise
+27,C,Fonctionnel,Versailles Château Rive Gauche,Massy - Palaiseau
+28,C,Fonctionnel,Massy - Palaiseau,Versailles Château Rive Gauche
+29,C,Fonctionnel,Versailles Château Rive Gauche,Saint-Martin d'Étampes
+30,C,Fonctionnel,Saint-Martin d'Étampes,Versailles Château Rive Gauche
+31,C,Fonctionnel,Versailles Château Rive Gauche,Dourdan la Forêt
+32,C,Fonctionnel,Dourdan la Forêt,Versailles Château Rive Gauche
+33,C,Fonctionnel,Saint-Quentin en Yvelines - Montigny-le-Bretonneux,Massy - Palaiseau
+34,C,Fonctionnel,Massy - Palaiseau,Saint-Quentin en Yvelines - Montigny-le-Bretonneux
+35,C,Fonctionnel,Saint-Quentin en Yvelines - Montigny-le-Bretonneux,Saint-Martin d'Étampes
+36,C,Fonctionnel,Saint-Martin d'Étampes,Saint-Quentin en Yvelines - Montigny-le-Bretonneux
+37,C,Fonctionnel,Saint-Quentin en Yvelines - Montigny-le-Bretonneux,Dourdan la Forêt
+38,C,Fonctionnel,Dourdan la Forêt,Saint-Quentin en Yvelines - Montigny-le-Bretonneux
+39,D,Fonctionnel,Creil,Melun
+40,D,Fonctionnel,Melun,Creil
+41,D,Fonctionnel,Creil,Corbeil-Essonnes
+42,D,Fonctionnel,Corbeil-Essonnes,Creil
+43,D,Fonctionnel,Creil,Malesherbes
+44,D,Fonctionnel,Malesherbes,Creil
+45,D,Fonctionnel,Juvisy,Melun
+46,D,Fonctionnel,Melun,Juvisy
+47,D,Fonctionnel,Juvisy,Corbeil-Essonnes
+48,D,Fonctionnel,Corbeil-Essonnes,Juvisy
+49,D,Fonctionnel,Corbeil-Essonnes,Melun
+50,D,Fonctionnel,Melun,Corbeil-Essonnes
+51,D,Fonctionnel,Corbeil-Essonnes,Malesherbes
+52,D,Fonctionnel,Malesherbes,Corbeil-Essonnes
+53,E,Fonctionnel,Nanterre-La-Folie,Chelles - Gournay
+54,E,Fonctionnel,Chelles - Gournay,Nanterre-La-Folie
+55,E,Fonctionnel,Nanterre-La-Folie,Villiers-sur-Marne - Le Plessis-Trévise
+56,E,Fonctionnel,Villiers-sur-Marne - Le Plessis-Trévise,Nanterre-La-Folie
+57,E,Fonctionnel,Nanterre-La-Folie,Tournan
+58,E,Fonctionnel,Tournan,Nanterre-La-Folie
